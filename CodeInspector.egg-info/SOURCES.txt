@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+CodeInspector/__init__.py
+CodeInspector/cli.py
+CodeInspector/main.py
+CodeInspector/utils.py
+CodeInspector.egg-info/PKG-INFO
+CodeInspector.egg-info/SOURCES.txt
+CodeInspector.egg-info/dependency_links.txt
+CodeInspector.egg-info/entry_points.txt
+CodeInspector.egg-info/top_level.txt
+tests/test_main.py
